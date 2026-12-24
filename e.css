@@ -5,23 +5,19 @@
     background-color: #1b3764;
     padding: 15px 40px;
 }
-
 .b, .f, .c, .d, .g {
     display: flex;
     align-items: center;
 }
-
 .c {
     gap: 8px;
     color: white;
     font-size: 24px;
     margin-right: 30px;
 }
-
 .d {
     gap: 10px;
 }
-
 .e {
     width: 32px;
     height: 32px;
@@ -32,30 +28,130 @@
     cursor: pointer;
     margin-left: 10px;
 }
-
 .g {
     gap: 25px;
     margin-right: 25px;
 }
-
 .h {
     color: #ffca42;
     cursor: pointer;
 }
-
 .i {
     color: white;
     cursor: pointer;
 }
-
 .j {
     margin-right: 25px;
     cursor: pointer;
 }
-
 .k {
     background-color: #ffca42;
     color: #1b3764;
     padding: 12px 30px;
     cursor: pointer;
+}
+.mm {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 100%;
+    margin: 0 auto;
+    gap: 50px;
+    background-color: #1b3764;
+    
+}
+.nn {
+    flex: 1;
+    margin-top: 100px;
+    margin-left: 100px;
+}
+.oo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.pp {
+    width: 28px;
+    height: 3px;
+    display: block;
+}
+.qq {
+    color: white;
+    font-size: 16px;
+}
+.rr {
+    color: white;
+    font-size: 56px;
+    line-height: 1.15;
+    margin-bottom: 24px;
+    margin-top: 8px;
+}
+.ss {
+    color: #b4c7e7;
+    font-size: 16px;
+    line-height: 1.6;
+    max-width: 470px;
+    margin-bottom: 36px;
+}
+.tt {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+    margin-bottom: 48px;
+}
+.uu {
+    background: #ffc943;
+    color: #1b3764;
+    font-size: 15px;
+    padding: 16px 40px;
+    cursor: pointer;
+}
+.vv {
+    color: white;
+    font-size: 15px;
+    border-bottom: 1px solid white;
+    padding-bottom: 4px;
+    cursor: pointer;
+}
+.ww {
+    display: flex;
+    gap: 44px;
+}
+.xx {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.yy {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.zz {
+    width: 12px;
+    height: 12px;
+    display: block;
+}
+.ab {
+    color:white;
+    font-family: Georgia, serif;
+    font-size: 18px;
+}
+.cd {
+    color: #b4c7e7;
+    font-size: 14px;
+    margin-left: 22px;
+}
+.ef {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 100px;
+    margin-right: 50px;
+    height: 700px;
+}
+.gh {
+    max-width: 100%;
+    height: auto;
+    display: block;
 }
