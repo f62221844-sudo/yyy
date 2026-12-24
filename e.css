@@ -49,6 +49,7 @@
     color: #1b3764;
     padding: 12px 30px;
     cursor: pointer;
+    border: none;
 }
 .mm {
     display: flex;
@@ -105,6 +106,7 @@
     font-size: 15px;
     padding: 16px 40px;
     cursor: pointer;
+    border: none;
 }
 .vv {
     color: white;
@@ -149,6 +151,8 @@
     margin-top: 100px;
     margin-right: 50px;
     height: 700px;
+    width: 500px;
+    margin-bottom: 50px;
 }
 .gh {
     max-width: 100%;
@@ -225,12 +229,12 @@
     font-size: 20px;
 }
 .pz {
-    display: inline-block;
     border: 2px solid #ffc943;
     color: #1b3764;
     font-size: 17px;
     padding: 16px 44px;
     cursor: pointer;
+    background-color: white;
 }
 .qa {
     display: flex;
@@ -378,4 +382,57 @@
     color: #8f9ba8;
     font-size: 16px;
     line-height: 1.5;
+}
+.va {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 100%;
+    margin: 0 auto;
+    gap: 50px;
+    margin-top: 150px;
+    background-color: #1b3764;
+}
+.vb {
+    flex: 1;
+    margin-left: 60px;
+}
+.vc {
+    color: white;
+    font-size: 42px;
+    margin-bottom: 16px;
+}
+.vd {
+    width: 48px;
+    height: 3px;
+    display: block;
+    margin-bottom: 24px;
+}
+.ve {
+    color: #b4c7e7;
+    font-size: 16px;
+    line-height: 1.6;
+    max-width: 460px;
+    margin-bottom: 34px;
+}
+.vf {
+    border: 2px solid #ffc943;
+    color: white;
+    font-size: 16px;
+    padding: 16px 44px;
+    cursor: pointer;
+    background-color: #1b3764;
+}
+.vg {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 60px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.vh {
+    max-width: 100%;
+    height: auto;
+    display: block;
 }
