@@ -1,0 +1,61 @@
+.a {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1b3764;
+    padding: 15px 40px;
+}
+
+.b, .f, .c, .d, .g {
+    display: flex;
+    align-items: center;
+}
+
+.c {
+    gap: 8px;
+    color: white;
+    font-size: 24px;
+    margin-right: 30px;
+}
+
+.d {
+    gap: 10px;
+}
+
+.e {
+    width: 32px;
+    height: 32px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+.g {
+    gap: 25px;
+    margin-right: 25px;
+}
+
+.h {
+    color: #ffca42;
+    cursor: pointer;
+}
+
+.i {
+    color: white;
+    cursor: pointer;
+}
+
+.j {
+    margin-right: 25px;
+    cursor: pointer;
+}
+
+.k {
+    background-color: #ffca42;
+    color: #1b3764;
+    padding: 12px 30px;
+    cursor: pointer;
+}
