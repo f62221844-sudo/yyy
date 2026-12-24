@@ -335,3 +335,47 @@
     color: #d6e0f0;
     font-size: 14px;
 }
+.sa {
+    max-width: 1200px;
+    margin: 0 auto;
+    margin-top: 200px;
+}
+.sb {
+    text-align: center;
+    margin-bottom: 50px;
+}
+.sc {
+    color: #1b3764;
+    font-size: 42px;
+    margin-bottom: 16px;
+}
+.sd {
+    width: 48px;
+    height: 3px;
+    display: inline-block;
+}
+.se {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+.sf {
+    flex: 1;
+    text-align: center;
+}
+.sg {
+    height: 90px;
+    width: auto;
+    margin-bottom: 20px;
+    display: inline-block;
+}
+.sh {
+    color: #1b3764;
+    font-size: 22px;
+    margin-bottom: 14px;
+}
+.si {
+    color: #8f9ba8;
+    font-size: 16px;
+    line-height: 1.5;
+}
